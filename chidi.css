@@ -65,7 +65,7 @@ body {
   font-size: 16px;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
-  overflow-x: hidden;
+  overflow-x: clip;
   transition: background-color 220ms ease, color 220ms ease;
 }
 
@@ -156,8 +156,8 @@ img {
 
 .header {
   position: sticky;
-  top: 16px;
-  z-index: 100;
+  top: 0;
+  z-index: 10;
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto auto;
   align-items: center;
@@ -1380,6 +1380,7 @@ body[data-theme="dark"] .mobile-nav {
   }
 
   .header {
+    position: sticky;
     top: 0;
     grid-template-columns: auto minmax(0, 1fr) auto;
     padding: 14px 16px;
@@ -1732,6 +1733,7 @@ body[data-theme="light"] {
 .header {
   position: sticky;
   top: 0;
+  z-index: 10;
   display: flex;
   width: 100%;
   min-height: 86px;
@@ -2464,6 +2466,9 @@ body[data-theme="dark"] .case-study {
   }
 
   .header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
     min-height: 72px;
     padding: 12px 0;
     gap: 12px;

@@ -72,6 +72,12 @@ html {
   overflow-x: clip;
 }
 
+.header,
+.shop-header {
+  position: sticky;
+  top: 0;
+}
+
 .scroll-item {
   opacity: 0;
   transform: translate3d(0, 32px, 0);
