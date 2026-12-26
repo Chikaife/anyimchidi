@@ -34,6 +34,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="chidi.css">
+<link rel="stylesheet" href="site-effects.css">
+<script src="site-effects.js"></script>
 
 <script type="application/ld+json">
 {
@@ -59,6 +61,12 @@
 <script src="chidi.js" defer></script>
 </head>
 <body id="home">
+<div class="site-loader" id="siteLoader" role="progressbar" aria-label="Loading website" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <img class="site-loader__logo" src="/images/chidi_logo-nobg.png" alt="">
+    <span class="site-loader__label">Loading</span>
+    <span class="site-loader__percentage" id="siteLoaderPercentage" aria-hidden="true">0%</span>
+    <span class="site-loader__track" aria-hidden="true"><span class="site-loader__bar" id="siteLoaderBar"></span></span>
+</div>
 <div class="page-container">
 <header class="header">
 <a class="brand" href="/" aria-label="Anyim Chidi home"><img src="images/chidi_logo-nobg.png" alt="Anyim Chidi logo"></a>
@@ -95,8 +103,11 @@
 </nav>
 
 <section class="hero scroll-item">
-    <div>
-        <h1 id="letter-hero">Hi, I’m Chidi. <br> I build modern experiences for the web</h1>
+    <div class="hero__content">
+        <h1 id="letter-hero" aria-label="Hi, I’m Chidi. I build modern experiences for the web">
+            <span class="hero__typed-line" aria-hidden="true"><span data-typewriter="Hi, I’m Chidi.">Hi, I’m Chidi.</span><span class="typewriter-caret"></span></span>
+            <span class="hero__tagline" aria-hidden="true">I build modern experiences for the web</span>
+        </h1>
         <p>I’m a software developer interested in web technologies, software engineering, and accessible digital products. Explore my work, technical interests, and research interests.</p>
         <div class="button-center scroll-item hero-actions">
         <a class="lux-button" href="https://calendly.com/anyimchidi/30min" target="_blank" rel="noopener noreferrer">Book an intro call</a>

@@ -41,9 +41,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700,800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="shop-style.css?v=4">
+<link rel="stylesheet" href="/site-effects.css">
+<script src="/site-effects.js"></script>
 <script src="shop.js?v=4" defer></script>
 </head>
 <body>
+<div class="site-loader" id="siteLoader" role="progressbar" aria-label="Loading website" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <img class="site-loader__logo" src="/images/chidi_logo-nobg.png" alt="">
+    <span class="site-loader__label">Loading</span>
+    <span class="site-loader__percentage" id="siteLoaderPercentage" aria-hidden="true">0%</span>
+    <span class="site-loader__track" aria-hidden="true"><span class="site-loader__bar" id="siteLoaderBar"></span></span>
+</div>
 
 <div class="wrap">
 <header class="shop-header">

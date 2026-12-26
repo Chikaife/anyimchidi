@@ -53,23 +53,6 @@ function updateClock() {
 updateClock();
 setInterval(updateClock, 1000);
 
-const items = document.querySelectorAll(".scroll-item");
-
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add("show");
-        } else {
-            entry.target.classList.remove("show");
-        }
-    });
-});
-
-items.forEach(item => {
-    observer.observe(item);
-});
-
-
 var WHATSAPP_NUMBER = "2348067206105";
 var FORMSPREE_URL = "https://formspree.io/f/xoejwjol";
 

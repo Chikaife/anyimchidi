@@ -99,19 +99,3 @@ if (contactForm) {
     console.log({ name, email, message });
     });
 }
-
-const items = document.querySelectorAll(".scroll-item");
-
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add("show");
-        } else {
-            entry.target.classList.remove("show");
-        }
-    });
-});
-
-items.forEach(item => {
-    observer.observe(item);
-});
